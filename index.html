@@ -409,6 +409,7 @@
             margin: 6px 0 16px;
         }
     </style>
+    <script src="https://sad.adsgram.ai/js/sad.min.js"></script>
 </head>
 <body>
 
@@ -563,6 +564,16 @@
             <div class="page-header">
                 <span class="tag"><i class="fas fa-envelope"></i> Bog‘lanish</span>
                 <h1>Biz bilan aloqa</h1>
+                <script>
+        // SDK ni ishga tushirish
+        const adController = window.Adsgram.init({ 
+            blockId: "int-40425" 
+        });
+
+        document.getElementById('showAd').onclick = function() {
+            adController.show();
+        };
+    </script>
                 <p>Savollar, takliflar yoki hamkorlik uchun bizga yozing.</p>
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:40px; margin-top:10px;">
@@ -671,5 +682,4 @@
 
         })();
     </script>
-<script src="https://richinfo.co/richpartners/pops/js/richads-pu-ob.js" data-pubid="1018576" data-siteid="403215" async data-cfasync="false"></script></body>
 </html>
