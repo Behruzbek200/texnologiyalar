@@ -564,16 +564,17 @@
             <div class="page-header">
                 <span class="tag"><i class="fas fa-envelope"></i> Bog‘lanish</span>
                 <h1>Biz bilan aloqa</h1>
-                <script>
-        // SDK ni ishga tushirish
-        const adController = window.Adsgram.init({ 
-            blockId: "int-40425" 
-        });
+               <script>
+    // SDK ni ishga tushirish
+    const adController = window.Adsgram.init({ 
+        blockId: "int-40426"   // Vergul va qavs to'g'ri yopilgan
+    });
 
-        document.getElementById('showAd').onclick = function() {
-            adController.show();
-        };
-    </script>
+    // Tugma bosilganda reklamani ko'rsatish
+    document.getElementById('showAd').onclick = function() {
+        adController.show();
+    };
+</script>
                 <p>Savollar, takliflar yoki hamkorlik uchun bizga yozing.</p>
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:40px; margin-top:10px;">
